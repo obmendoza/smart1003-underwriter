@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NQMF's Smart1003 – Agent Assistant for Underwriters</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="app-header-top">
+      <div>
+        <div class="title">NQMF's Smart1003 – Agent Assistant for Underwriters</div>
+        <div class="pill">
+          <span>Loan: 24-1107-00321</span> •
+          <span>Borrower: Maria &amp; Daniel Santos</span> •
+          <span>Program: NQM Flex 12-Month Bank Statement</span>
+        </div>
+      </div>
+      <div>
+        <div class="kpi-chip">Status: UW Review</div>
+      </div>
+    </div>
+    <div class="subline">
+      <span>Channel: Wholesale – Broker: Sunrise Lending Group</span>
+      <span>LTV: 78%</span>
+      <span>DTI: 41%</span>
+      <span>DSCR: 1.32x</span>
+      <span>Reserves: 6 / 9 months</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="nav-section-title">Navigation</div>
+      <div class="nav-item active">
+        <span>Smart1003 Snapshot</span>
+      </div>
+      <div class="nav-item">
+        <span>Eligibility &amp; Pricing</span>
+      </div>
+      <div class="nav-item">
+        <span>1003 Sections</span>
+      </div>
+      <div class="nav-item">
+        <span>Income Analysis</span>
+        <span class="badge">3/4</span>
+      </div>
+      <div class="nav-item">
+        <span>Asset Analysis / Reserves</span>
+        <span class="badge">2/3</span>
+      </div>
+      <div class="nav-item">
+        <span>Docs &amp; Needs List</span>
+        <span class="badge">18/24</span>
+      </div>
+      <div class="nav-item">
+        <span>Predicted Conditions</span>
+      </div>
+      <div class="nav-item">
+        <span>Exceptions &amp; Overrides</span>
+      </div>
+      <div class="nav-item">
+        <span>Agent Activity Log</span>
+      </div>
+
+      <div class="role-toggle">
+        <div style="margin-bottom:4px; opacity:0.8;">View as:</div>
+        <button class="active">Underwriter</button>
+        <button>AE / RM</button>
+        <button>Processor</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="tabs">
+        <div class="tab active">Smart1003 Snapshot</div>
+        <div class="tab">Income</div>
+        <div class="tab">Docs &amp; Conditions</div>
+        <div class="tab">Guideline Fit</div>
+        <div class="tab">Timeline</div>
+      </div>
+
+      <div class="card-row">
+        <div class="card">
+          <div class="card-header">
+            <span>Agent Checklist – Pre-Underwrite</span>
+          </div>
+          <div class="checklist-item">
+            <span>1003 completeness</span>
+            <span>
+              <span class="status-pill status-ok">92% ✓</span>
+              <button class="btn-small">View 1003 Map</button>
+            </span>
+          </div>
+          <div class="checklist-item">
+            <span>Income coverage</span>
+            <span>
+              <span class="status-pill status-warn">3 / 4 sources</span>
+              <button class="btn-small">Open Income Agent</button>
+            </span>
+          </div>
+          <div class="checklist-item">
+            <span>Assets &amp; reserves</span>
+            <span>
+              <span class="status-pill status-warn">6 / 9 months</span>
+              <button class="btn-small">Open Asset Agent</button>
+            </span>
+          </div>
+          <div class="checklist-item">
+            <span>Docs &amp; needs list</span>
+            <span>
+              <span class="status-pill status-warn">18 / 24 docs</span>
+              <button class="btn-small">Open Needs List</button>
+            </span>
+          </div>
+          <div class="checklist-item">
+            <span>Guideline fit &amp; overlays</span>
+            <span>
+              <span class="status-pill status-ok">41 / 45 rules</span>
+              <button class="btn-small">View Exceptions</button>
+            </span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span>Key Metrics – Smart1003</span>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">LTV</div>
+              <div class="kpi-value">78%</div>
+              <div class="kpi-label">Max allowed: 80%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">DTI</div>
+              <div class="kpi-value">41%</div>
+              <div class="kpi-label">Overlay review if &gt; 43%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">DSCR</div>
+              <div class="kpi-value">1.32x</div>
+              <div class="kpi-label">Min required: 1.15x</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Reserves</div>
+              <div class="kpi-value">6 / 9 mo</div>
+              <div class="kpi-label">Shortfall: 3 months</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span>Origination Timeline – Agentic Flow</span>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <span>Scenario created (AE)</span>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <span>Eligibility &amp; Quick Quote (Agent)</span>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <span>Needs List generated</span>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <span>Docs uploaded (Processor)</span>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <span>Predictive Conditions (Agent)</span>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-dot pending"></div>
+            <span>Smart1003 UW Review</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="right-rail">
+      <div class="rail-card">
+        <div class="rail-title">Agent Highlights</div>
+        <div class="rail-item">
+          <span class="label">Income Agent:</span>
+          SE + DSCR income ready. W-2 for Daniel flagged for final VOE.
+        </div>
+        <div class="rail-item">
+          <span class="label">Docs Agent:</span>
+          Missing Chase Biz statements 10–12 needed to complete 9-mo reserves.
+        </div>
+        <div class="rail-item">
+          <span class="label">Guideline Agent:</span>
+          All overlays pass except reserves; suggests compensating factors or additional assets.
+        </div>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">Alerts &amp; Exceptions</div>
+        <div class="rail-item">⚠ HOI policy expires in 23 days – must be valid through closing.</div>
+        <div class="rail-item">⚠ Large deposit ($16,400) Feb 2025 – LOE required.</div>
+        <div class="rail-item">⚠ Business name mismatch between 1003 and bank statements.</div>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">Next Best Actions</div>
+        <div class="rail-actions">
+          <button>Accept AI Needs List</button>
+          <button>Re-run Predicted Conditions</button>
+          <button>Generate UW Summary</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle"></div>
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Notification -->
+  <div id="notification" class="notification"></div>
+
+  <!-- JavaScript -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/init.js"></script>
+</body>
+</html>
