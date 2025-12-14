@@ -2,6 +2,10 @@
 
 An AI-powered agent assistant for mortgage underwriters to streamline the loan review process.
 
+## 🚀 Live Demo
+
+**Try it now:** [https://obmendoza.github.io/smart1003-underwriter/](https://obmendoza.github.io/smart1003-underwriter/)
+
 ## Project Structure
 
 ```
